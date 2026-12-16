@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "syretaBrowser",
+  "name": "syretaBrowser",
+  "tagline": "Chrome oder Edge über die zusätzliche VPN des VPN-Miniservers",
+  "category": "Netzwerk",
+  "exe": "syretaBrowser.exe",
+  "upgradeCode": "A38051A9-64D8-4EF3-996E-84524C5F991B",
+  "registryKey": "Software\\syreta\\syretaBrowser",
+  "updateManifest": "syretabrowser-update.json",
+  "dataFolder": "syretaBrowser",
+  "extensions": false,
+  "vpn": "builtIn"
+}
